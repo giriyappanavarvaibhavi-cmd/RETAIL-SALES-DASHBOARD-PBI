@@ -1,0 +1,149 @@
+EmpCode,Name,Gender,Home Country,Marital Status,Salary,Hire Date,Designation,Job Level,Cost Center,Location,Work Country,Department,Age Gp,Exp Gp
+E001,Lamya Qasim,Female,Jordan,Married,66200,6-Oct-2000,President,Manager,Shared Services,Abu Dhabi,UAE,Mgmt,36-50,11 >=
+E002,Ayman Ghanem,Male,Jordan,Married,61500,20-Nov-2010,Senior Executive,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,26-35,06-10
+E003,Ahlam Mutwali,Female,Palestine,Married,58600,2-Mar-2004,Staff,Non-Manager,Non-Frozen Food,Abu Dhabi,UAE,Sales,26-35,11 >=
+E004,Ghada Shadi,Female,Egypt,Married,112500,14-Oct-1998,Manager,Manager,Non-Frozen Food,Dubai,UAE,Sales,36-50,11 >=
+E005,Pamela Rosales,Female,Philippines,Married,32100,4-Mar-2001,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Admin,36-50,11 >=
+E006,Kamal Jasrotia,Male,India,Married,44900,15-May-2009,Manager,Manager,Shared Services,Dubai,UAE,IT,26-35,06-10
+E007,Sushil Kolangde,Male,India,Married,110500,2-Nov-2013,Officer,Non-Manager,Shared Services,Dubai,UAE,Fiin,21-25,02-05
+E008,Jenefer Sanvictores,Female,Philippines,Married,55000,14-Apr-2013,Senior Executive,Non-Manager,Frozen Food,Kuwait City,Kuwait,Sales,26-35,02-05
+E009,Caridad Diaz,Female,Philippines,Married,4300,10-Mar-2012,Senior Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,HR,26-35,02-05
+E010,Madhu Solanki,Male,India,Married,60900,5-Jan-2005,Chief Executive,Manager,Shared Services,Dubai,UAE,Mgmt,36-50,11 >=
+E011,Girish Bhatia,Male,India,Married,16000,22-Jun-2009,Manager,Manager,Shared Services,Dubai,UAE,Admin,26-35,06-10
+E012,Bejoy Gangadharan,Male,India,Married,31600,2-Aug-2005,Senior Manager,Manager,Non-Frozen Food,Dubai,UAE,Prodn,26-35,11 >=
+E013,Andrew Mercado,Male,Philippines,Married,7500,22-Feb-2014,Senior Manager,Manager,Frozen Food,Abu Dhabi,UAE,Prodn,26-35,01-02
+E014,Krishnamurthy Pillai,Male,India,Married,21700,18-Jul-2008,President,Manager,Shared Services,Dubai,UAE,Mgmt,21-25,06-10
+E015,Zayed Reda,Male,Jordan,Married,11200,23-May-2012,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Fiin,26-35,02-05
+E016,Fernando Segundo,Male,Philippines,Married,42000,9-Nov-2014,Manager,Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,01-02
+E017,Koushik Bhattacharya,Male,India,Married,33300,9-Dec-2004,Senior Executive,Non-Manager,Shared Services,Dubai,UAE,Admin,21-25,11 >=
+E018,Ahlam Rami,Female,Jordan,Married,55300,25-Oct-2010,Manager,Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,26-35,06-10
+E019,Yasmin Abdul Hasseb,Female,Jordan,Married,75800,27-Jul-2015,Senior Officer,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,21-25,01-02
+E020,Alaa Ahmed,Female,Jordan,Married,38100,16-Aug-2014,Executive,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,21-25,01-02
+E021,Besan Omar,Female,Egypt,Married,47700,14-Apr-2010,Manager,Manager,Non-Frozen Food,Muscat,Oman,Sales,21-25,06-10
+E022,Tahani Shukri,Female,Egypt,Married,25800,2-Jul-2004,Senior Executive,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,26-35,11 >=
+E023,Shaji Pillai,Male,India,Married,40800,2-Aug-2011,Senior Executive,Non-Manager,Non-Frozen Food,Dubai,UAE,Fiin,21-25,02-05
+E024,Samya Shukri,Female,Egypt,Married,106900,21-Apr-2009,Officer,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,26-35,06-10
+E025,Geeta Bijapurkar,Female,India,Married,27300,24-May-2015,Senior Executive,Non-Manager,Non-Frozen Food,Dubai,UAE,HR,21-25,01-02
+E026,Ilyas Rahman,Male,Egypt,Married,61500,18-Aug-2011,Senior Executive,Non-Manager,Non-Frozen Food,Muscat,Oman,Sales,21-25,02-05
+E027,Abelonw Adolf,Female,Denmark,Married,83800,24-Sep-2013,Manager,Manager,Frozen Food,Abu Dhabi,UAE,Sales,26-35,02-05
+E028,Jirbeel Essa,Male,Jordan,Married,31900,27-May-2007,Officer,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,21-25,06-10
+E029,Hasna Shakir,Female,Egypt,Married,6300,1-May-2006,Executive,Non-Manager,Frozen Food,Doha,Qatar,Sales,21-25,06-10
+E030,Omar Mosa,Male,Egypt,Married,86900,22-Jul-2015,Manager,Manager,Non-Frozen Food,Dubai,UAE,Sales,21-25,01-02
+E031,Faisal Tahir,Male,Egypt,Married,3200,5-Jul-2005,Manager,Manager,Frozen Food,Doha,Qatar,Sales,21-25,11 >=
+E032,Enas Reda,Female,Jordan,Married,115100,2-Feb-2009,Officer,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,26-35,06-10
+E033,Sujeet Mitra,Male,India,Married,110900,6-Jan-2013,Manager,Manager,Frozen Food,Kuwait City,Kuwait,Sales,21-25,02-05
+E034,Agnes Albin,Female,Denmark,Married,65200,4-Jan-2008,Executive,Non-Manager,Frozen Food,Dubai,UAE,Sales,26-35,06-10
+E035,Eswar Babu,Male,India,Single,39300,27-Mar-2014,Senior Executive,Non-Manager,Frozen Food,Kuwait City,Kuwait,Sales,26-35,01-02
+E036,Majdi Karim,Male,Egypt,Married,57000,11-Jan-2006,Senior Executive,Non-Manager,Non-Frozen Food,Muscat,Oman,Sales,20 <=,06-10
+E037,Ruby James,Female,United Kingdom,Married,82600,11-Oct-2002,Manager,Manager,Non-Frozen Food,Jeddah,Saudi Arabia,Sales,21-25,11 >=
+E038,Ahmad Jamil,Male,Jordan,Married,112400,18-Dec-2000,Officer,Non-Manager,Shared Services,Dubai,UAE,Admin,36-50,11 >=
+E039,Maher Shafiq,Male,Jordan,Married,20500,23-Apr-2011,Executive,Non-Manager,Shared Services,Abu Dhabi,UAE,IT,26-35,02-05
+E040,Robbie Williams,Male,Philippines,Married,113800,20-Jan-1999,Manager,Manager,Frozen Food,Dubai,UAE,Logis,36-50,11 >=
+E041,Dawood Dahi,Male,Egypt,Married,94600,26-Sep-2013,President,Manager,Shared Services,Dubai,UAE,Mgmt,26-35,02-05
+E042,Akram Hani,Male,Palestine,Single,29600,22-Jan-2006,Senior Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,20 <=,06-10
+E043,Ahlam Khalid,Female,Jordan,Single,52300,12-Nov-2004,Senior Executive,Non-Manager,Shared Services,Dubai,UAE,Fiin,36-50,11 >=
+E044,Fahid Al Zaidi,Male,Saudi Arabia,Married,32700,12-Jan-2007,Executive,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Mktg,26-35,06-10
+E045,Arun Sharma,Male,India,Married,98600,15-Mar-2005,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,26-35,11 >=
+E046,Tomas Santiago,Male,Philippines,Single,84900,10-Sep-2007,Senior Executive,Non-Manager,Non-Frozen Food,Abu Dhabi,UAE,Logis,20 <=,06-10
+E047,Faiz Al Kendi,Male,Palestine,Married,39900,2-May-2006,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,26-35,06-10
+E048,Mohammad Al Rumaithi,Male,Lebanon,Married,59800,3-Nov-2014,Manager,Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,01-02
+E049,Jihad Osama,Male,Palestine,Married,118700,9-May-2015,Senior Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,01-02
+E050,Katie Alexander,Female,United Kingdom,Single,36400,2-Jun-2011,Executive,Non-Manager,Non-Frozen Food,Jeddah,Saudi Arabia,Sales,20 <=,02-05
+E051,Rasha Al Roujoob,Female,Jordan,Single,42700,23-Dec-2010,Executive,Non-Manager,Non-Frozen Food,Manama,Bahrain,Sales,20 <=,06-10
+E052,Hana Rushdi,Female,Egypt,Married,20400,7-Feb-2014,Officer,Non-Manager,Non-Frozen Food,Muscat,Oman,Sales,21-25,01-02
+E053,Tag Al Sir Ahmed,Male,Sudan,Single,10000,21-Nov-2009,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,06-10
+E054,Sneha Thakur,Female,India,Married,57100,8-Aug-2015,Manager,Manager,Shared Services,Dubai,UAE,Fiin,21-25,01-02
+E055,Vinod Pillai,Male,India,Married,43100,22-May-1998,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,36-50,11 >=
+E056,Vijay Chouhan,Male,India,Single,80200,22-Jun-2012,Senior Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,Admin,21-25,02-05
+E057,Pradeep Dinkar,Male,India,Married,117100,3-Jun-2012,Manager,Manager,Non-Frozen Food,Manama,Bahrain,Sales,26-35,02-05
+E058,Hani Fawzi,Male,Kuwait,Married,113300,14-Oct-2009,Senior Officer,Non-Manager,Non-Frozen Food,Kuwait City,Kuwait,Sales,21-25,06-10
+E059,Jassim Diya,Male,Bahrain,Married,37900,10-Jun-2010,Executive,Non-Manager,Non-Frozen Food,Manama,Bahrain,Sales,20 <=,06-10
+E060,Majid Shahab,Male,Egypt,Married,41400,15-Sep-2015,Senior Officer,Non-Manager,Non-Frozen Food,Muscat,Oman,Sales,21-25,01-02
+E061,Agathe   Adelbert,Female,Germany,Married,3800,6-Aug-2012,Manager,Manager,Non-Frozen Food,Jeddah,Saudi Arabia,Sales,26-35,02-05
+E062,Adam Alfons,Male,Germany,Married,17100,3-Apr-2008,Executive,Non-Manager,Non-Frozen Food,Sharjah,UAE,Sales,20 <=,06-10
+E063,Hasib Al Hamadi,Male,Jordan,Single,116600,4-Nov-2005,Senior Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Logis,21-25,11 >=
+E064,Afif Rezk,Male,Jordan,Single,107600,4-Jan-2007,Senior Officer,Non-Manager,Non-Frozen Food,Kuwait City,Kuwait,Sales,20 <=,06-10
+E065,Ankur Dhar,Male,India,Married,7000,21-Nov-2008,Manager,Manager,Non-Frozen Food,Muscat,Oman,Sales,26-35,06-10
+E066,Duha Al Zaidi,Male,Oman,Married,16000,22-Jul-2005,Executive,Non-Manager,Non-Frozen Food,Muscat,Oman,Sales,21-25,11 >=
+E067,Yaqoub Loyai,Male,Oman,Married,45900,3-Dec-2005,Executive,Non-Manager,Non-Frozen Food,Muscat,Oman,Sales,21-25,11 >=
+E068,Jean Gregorio,Female,Egypt,Married,3600,21-Feb-2014,Senior Executive,Non-Manager,Non-Frozen Food,Muscat,Oman,Mktg,26-35,01-02
+E069,Abdul Kadir Usman,Male,Palestine,Single,121700,19-Nov-2006,Manager,Manager,Frozen Food,Abu Dhabi,UAE,Fiin,21-25,06-10
+E070,Pushparaj Shetty,Male,India,Married,120200,13-May-2007,Senior Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Sales,20 <=,06-10
+E071,Sivakumar Ravichandran,Female,India,Married,86700,25-Oct-2008,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Sales,26-35,06-10
+E072,Firas Nasir,Male,Oman,Married,64100,8-Apr-2004,Executive,Non-Manager,Non-Frozen Food,Muscat,Oman,Sales,21-25,11 >=
+E073,Adeline Absolon  ,Female,France,Single,105000,1-May-2009,Manager,Manager,Non-Frozen Food,Sharjah,UAE,Sales,20 <=,06-10
+E074,Akram Tahboob,Male,Palestine,Single,3700,9-Nov-2006,Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,Sales,21-25,06-10
+E075,Sunita Grewal,Female,India,Single,28000,16-Jun-2011,Senior Officer,Non-Manager,Shared Services,Dubai,UAE,Mktg,21-25,02-05
+E076,Amjad Reda,Male,Morocco,Single,98800,21-Oct-2015,Senior Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,01-02
+E077,Hatim Al Blooki,Male,Jordan,Married,118800,18-Jun-2009,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,26-35,06-10
+E078,Rasheed Reda,Male,Syria,Married,76400,26-Oct-2012,Senior Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,Sales,26-35,02-05
+E079,Khalid Bustan,Male,Syria,Married,72400,11-Mar-2010,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,20 <=,06-10
+E080,Sindhu Sugathan,Female,India,Married,9200,17-Aug-2014,Manager,Manager,Shared Services,Dubai,UAE,Mktg,21-25,01-02
+E081,Ivan Santos,Male,Philippines,Single,42500,25-Apr-2008,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,20 <=,06-10
+E082,Mustafa Kamal,Male,Palestine,Married,120600,17-Jun-2009,Senior Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,Fiin,26-35,06-10
+E083,Fahim Al Ali,Male,Lebanon,Married,16900,16-Oct-2009,Senior Officer,Non-Manager,Non-Frozen Food,Muscat,Oman,Sales,21-25,06-10
+E084,Amjad Waheed,Male,Saudi Arabia,Single,53100,17-May-2010,Staff,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,20 <=,06-10
+E085,Tahir Walid,Male,Saudi Arabia,Single,14500,16-Dec-2008,Executive,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,26-35,06-10
+E086,Esmail Al Mansouri,Male,Saudi Arabia,Married,107700,23-Jan-2006,Senior Executive,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,20 <=,06-10
+E087,Asim Waleed,Male,Jordan,Single,3800,17-Apr-2010,Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,Sales,26-35,06-10
+E088,Humaid Al Shamsi,Male,Syria,Married,96000,10-Jul-2010,Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,Sales,26-35,06-10
+E089,Hussain Al Zaabi,Male,Saudi Arabia,Married,50200,18-Nov-2011,Staff,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,26-35,02-05
+E090,Ibrahim Khader,Male,Egypt,Married,96100,22-Mar-2010,Executive,Non-Manager,Frozen Food,Abu Dhabi,UAE,Sales,20 <=,06-10
+E091,Adrien Alban   ,Male,France,Married,28300,22-Oct-2011,Executive,Non-Manager,Non-Frozen Food,Sharjah,UAE,Sales,26-35,02-05
+E092,Jaber Hassan,Male,Saudi Arabia,Married,80000,17-Jul-2013,Senior Officer,Non-Manager,Frozen Food,Riyadh,Saudi Arabia,Sales,21-25,02-05
+E093,Suha Ayesh,Female,Jordan,Single,101100,27-Dec-2008,Senior Officer,Non-Manager,Shared Services,Dubai,UAE,Mktg,20 <=,06-10
+E094,Nino Montalbo,Male,Philippines,Married,16100,19-Jan-2010,Senior Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,26-35,06-10
+E095,Indra Singh,Female,India,Single,59700,28-Jan-2010,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Sales,26-35,06-10
+E096,Khalifa Al Qarni,Male,Palestine,Married,54900,18-Jul-2006,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,26-35,06-10
+E097,Sabir Aziz,Male,Jordan,Married,122500,1-Sep-2010,Senior Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,26-35,06-10
+E098,Sheetal Shetti,Female,India,Single,79400,9-Jul-2004,Senior Executive,Non-Manager,Non-Frozen Food,Dubai,UAE,Sales,21-25,11 >=
+E099,Amer Tahboob,Male,Yemen,Married,70700,22-Dec-2010,Senior Executive,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,26-35,06-10
+E100,Mohammad Mustafa,Male,Yemen,Married,55800,8-Mar-2013,Manager,Manager,Non-Frozen Food,Dubai,UAE,Prodn,26-35,02-05
+E101,Maher Zaahir,Male,Egypt,Single,68700,11-May-2009,Senior Officer,Non-Manager,Non-Frozen Food,Muscat,Oman,Sales,20 <=,06-10
+E102,Rangarajan Balaji,Male,India,Single,72700,21-Dec-2010,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Sales,21-25,06-10
+E103,Fadi Al Mehairbi,Male,Syria,Married,113400,6-Jan-2015,Senior Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,01-02
+E104,Edison  Arceo,Male,Philippines,Married,82700,17-Nov-2014,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,26-35,01-02
+E105,Roderick Zabala,Male,Philippines,Single,110400,28-Dec-2014,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Logis,21-25,01-02
+E106,Chetna Sharma,Female,India,Single,106000,8-Apr-2013,Manager,Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,02-05
+E107,Malek Rushdi,Male,Syria,Married,104600,2-Jan-2013,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,02-05
+E108,Jack Daniel,Male,Philippines,Married,48200,9-Aug-2015,Senior Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,01-02
+E109,Rakesh Bhatiya,Male,India,Single,42500,24-Oct-2015,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,01-02
+E110,Amrita Chopra,Female,India,Divorced,113100,22-Jan-2006,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,06-10
+E111,Mamdouh Al Azraq,Male,Lebanon,Married,21300,4-Oct-2005,Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,11 >=
+E112,David Trash,Male,Philippines,Single,64100,4-Jan-2010,Officer,Non-Manager,Frozen Food,Dubai,UAE,Logis,20 <=,06-10
+E113,Ronan Gaile,Male,Philippines,Married,8200,14-Nov-2005,Senior Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,11 >=
+E114,Stephen Peterson,Male,Philippines,Single,48600,3-Dec-2003,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,11 >=
+E115,Fernando Segundo,Male,Philippines,Married,121700,22-Oct-2007,Officer,Non-Manager,Frozen Food,Dubai,UAE,Logis,21-25,06-10
+E116,Sunil Tauro,Male,India,Single,34700,11-Feb-2008,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,06-10
+E117,Jay Magboo,Male,Philippines,Single,77500,18-Feb-2012,Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,02-05
+E118,Julius Reyes,Male,Philippines,Single,94000,12-Aug-2003,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,11 >=
+E119,Ramesh Menon,Male,India,Married,43000,21-Feb-2007,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,06-10
+E120,Pradeep Katoch,Male,India,Married,8900,25-Aug-2009,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,20 <=,06-10
+E121,Ata ullah Majid,Male,Jordan,Single,19600,15-Jan-2007,Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Logis,20 <=,06-10
+E122,yasser Kamel,Male,Sudan,Married,18000,21-Apr-2014,Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,26-35,01-02
+E123,Shazia Khan,Female,India,Single,33900,28-Apr-2008,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,06-10
+E124,Walid Ali,Male,Egypt,Single,92900,26-Jul-2006,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,06-10
+E125,hosni Shaheen,Male,Syria,Married,79200,8-Sep-2009,Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Logis,21-25,06-10
+E126,Ayman Mohammad,Male,Egypt,Single,53600,20-Jun-2007,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,06-10
+E127,Mosa Salim,Male,Syria,Married,107300,25-Feb-2007,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,20 <=,06-10
+E128,Salim Al Shamsi,Male,Syria,Married,21300,7-Nov-2009,Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Logis,21-25,06-10
+E129,Fakhri Mohammad,Male,Egypt,Married,112000,6-Feb-1993,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,36-50,11 >=
+E130,Rami Al Huda,Male,Egypt,Married,36700,11-Apr-2003,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,36-50,11 >=
+E131,Raid Mustafa,Male,Morocco,Married,7900,11-Aug-2007,Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,20 <=,06-10
+E132,Raid Zaabi,Male,Egypt,Married,14400,8-Jul-2010,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,20 <=,06-10
+E133,Tahani Al Zaraq,Female,United Arab Emirates,Married,124800,1-Apr-2010,Manager,Manager,Shared Services,Dubai,UAE,HR,26-35,06-10
+E134,Ali Jabir,Male,Syria,Married,2200,13-Jun-2008,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,20 <=,06-10
+E135,Haydar Al Qubaisi,Male,Jordan,Married,11400,22-Aug-2004,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,11 >=
+E136,Omran Mohammad,Male,Syria,Single,110400,21-Jan-2015,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,01-02
+E137,Shaheen Saleem,Male,Egypt,Married,51300,26-Apr-2009,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,26-35,06-10
+E138,Gorge Essa,Male,Egypt,Single,57500,28-Feb-2014,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,26-35,01-02
+E139,Loyai Ibrahim,Male,Egypt,Single,116100,8-Jan-2014,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,01-02
+E140,Saeed Abdullah,Male,Egypt,Single,68600,12-Nov-2012,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,02-05
+E141,Abdul Aziz Qasim,Male,Egypt,Single,10200,2-Feb-2010,Officer,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,06-10
+E142,Najma Heptullah,Female,India,Single,66200,7-Nov-2012,Officer,Non-Manager,Shared Services,Dubai,UAE,HR,21-25,02-05
+E143,Robert Aquino,Male,Philippines,Single,25000,8-Mar-2006,Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,21-25,06-10
+E144,Ali Al Shamsi,Male,Egypt,Single,40300,6-Nov-2014,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,01-02
+E145,hossam Saeed,Male,Syria,Single,111100,14-May-2009,Staff,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,20 <=,06-10
+E146,Mansour Saad,Male,Egypt,Single,112100,11-Sep-2013,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,21-25,02-05
+E147,Ahmed Khader,Male,Morocco,Married,61400,26-Jul-2003,Staff,Non-Manager,Non-Frozen Food,Dubai,UAE,Prodn,26-35,11 >=
+E148,Samer Ali,Male,Jordan,Married,122500,22-May-2005,Officer,Non-Manager,Frozen Food,Abu Dhabi,UAE,Prodn,26-35,11 >=
